@@ -13,6 +13,12 @@ func main() {
 
 	fmt.Println(str1, str2, str3)
 	stringLength, err := fmt.Println("The value is", aNumber)
+
+	str4 := "Hello"
+	str5 := "World"
+	result := str4 + " " + str5
+	fmt.Printf("Joined string :%v\n", result) // Output: Hello World
+
 	if err == nil {
 		fmt.Println("String length:", stringLength)
 	}

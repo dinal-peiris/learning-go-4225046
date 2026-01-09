@@ -19,4 +19,5 @@ func main() {
 	circleRadius := 15.5
 	circumference := circleRadius * 2 * math.Pi
 	fmt.Printf("Circumference: %.f\n", circumference)
+	fmt.Printf("Circumference(Two decimal places): %.2f\n", circumference)
 }
